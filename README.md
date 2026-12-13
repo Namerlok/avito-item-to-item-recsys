@@ -106,7 +106,7 @@ Ranker с PairLogit сравнивает пары внутри запросов 
 [Ансамбль](src/recsys/release.py) вычисляет стандартизованные оценки `z` и веса `p` отдельно для каждой модели по всем кандидатам запроса.
 
 $$
-z_i = \frac{s_i-\operatorname{mean}(s)}{\operatorname{std}(s)+10^{-12}},
+z_i = \frac{s_i-\mathrm{mean}(s)}{\mathrm{std}(s)+10^{-12}},
 \qquad p_i = \frac{\exp((z_i-\max z)/0.5)}{\sum_j \exp((z_j-\max z)/0.5)}
 $$
 
