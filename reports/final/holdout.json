@@ -1,0 +1,58 @@
+{
+  "model_sha256": "e66fbb2b62ae789765ac5fa13c60ce64dfa6ce2dbd855d88986eea11fbd678ed",
+  "training_slices": [
+    "train_1",
+    "train_2",
+    "train_3"
+  ],
+  "cut_us": -86400000000,
+  "bootstrap": {
+    "delta": 0.022334001416516574,
+    "lo": 0.019258667416327084,
+    "hi": 0.025082314474079347,
+    "buyers": 202915,
+    "contributing_buyers": 6268,
+    "seed": 20261210,
+    "repetitions": 1000
+  },
+  "metrics": [
+    {
+      "slice": "holdout",
+      "model": "C01",
+      "positive": 7456,
+      "targets": 11671,
+      "NDCG@10": 0.18765112444419188,
+      "Recall@10": 0.25453097383520573,
+      "Recall@100": 0.472035901843681,
+      "HitRate@10": 0.299087982832618,
+      "HitRate@100": 0.5363465665236051,
+      "OracleNDCG@10": 0.48686958780895007
+    },
+    {
+      "slice": "holdout",
+      "model": "R01a",
+      "positive": 7456,
+      "targets": 11671,
+      "NDCG@10": 0.20998512586070897,
+      "Recall@10": 0.2941413295111855,
+      "Recall@100": 0.472035901843681,
+      "HitRate@10": 0.34415236051502146,
+      "HitRate@100": 0.5363465665236051,
+      "OracleNDCG@10": 0.48686958780895007
+    }
+  ],
+  "stats": {
+    "requests": 535408,
+    "positive_requests": 7456,
+    "targets": 11671,
+    "hit_requests": 3999,
+    "positive_pairs": 4928,
+    "mixed_groups": 3999,
+    "candidate_rows": 53517815,
+    "selected_queries": 7456,
+    "matrix_rows": 745568,
+    "sampled_misses": 3457,
+    "ranker_rows": 399868
+  },
+  "comparison_sha256": "c1fe83e20252fc231a038f8e722fef00e498683d3daf7e9c37ee01f3d33a2476"
+}

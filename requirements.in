@@ -1,0 +1,15 @@
+numpy==1.26.4
+pandas
+polars
+pyarrow==19.0.1
+duckdb
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+ipykernel
+pytest
+PyYAML
+catboost
+psutil

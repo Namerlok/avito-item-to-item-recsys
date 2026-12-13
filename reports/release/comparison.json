@@ -1,0 +1,66 @@
+{
+  "answer": {
+    "changed": 30996,
+    "changed_sets": 28648,
+    "changed_first": 6349,
+    "changed_positions": 219959,
+    "replaced": 66963,
+    "intersection": 243410,
+    "jaccard": 20621.27774675968,
+    "lengths": {
+      "10": 31037,
+      "3": 1
+    },
+    "requests": 31038,
+    "means": {
+      "changed": 0.9986468200270636,
+      "changed_sets": 0.922997615825762,
+      "changed_first": 0.2045557059088859,
+      "intersection": 7.842322314582125,
+      "jaccard": 0.6643880967446253
+    },
+    "old": {
+      "sha256": "b5740c73d6bf12ff3797894db9896c4ded9946922634079a70d105be54d275b7",
+      "cold": 1,
+      "cold_share": 3.2219297426000328e-06
+    },
+    "new": {
+      "sha256": "4fa128b121eb192dbf0cfa36089dba7568272c91c768f8ed386ddd5b474ab5e5",
+      "cold": 171,
+      "cold_share": 0.0005509499859846056
+    }
+  },
+  "answer_extra": {
+    "changed": 538532,
+    "changed_sets": 497579,
+    "changed_first": 113421,
+    "changed_positions": 3829007,
+    "replaced": 1158169,
+    "intersection": 4232725,
+    "jaccard": 358764.4691249979,
+    "lengths": {
+      "10": 539085,
+      "3": 10,
+      "0": 1,
+      "7": 2
+    },
+    "requests": 539098,
+    "means": {
+      "changed": 0.9989500981268712,
+      "changed_sets": 0.9229843182501141,
+      "changed_first": 0.21039031864336355,
+      "intersection": 7.851494533461449,
+      "jaccard": 0.665490261742759
+    },
+    "old": {
+      "sha256": "02de89cd61935ce0862679437fd6d12f1ea4abcd584d1d100a38bfb921fcd131",
+      "cold": 16,
+      "cold_share": 2.96796783613256e-06
+    },
+    "new": {
+      "sha256": "fcbbcc9b313682265d7a93992e918ed1814c4b7e9ef5741e5298cc5574032fe5",
+      "cold": 2672,
+      "cold_share": 0.0004956506286341375
+    }
+  }
+}

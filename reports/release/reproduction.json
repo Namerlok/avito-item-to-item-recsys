@@ -1,0 +1,159 @@
+{
+  "candidates": {
+    "train_1": {
+      "byte_equal": true,
+      "sha256": [
+        "4919819c775226cf57978c3073e4e1758127b56ecc78fff303ac3f4a72ee4936",
+        "4919819c775226cf57978c3073e4e1758127b56ecc78fff303ac3f4a72ee4936"
+      ]
+    },
+    "train_2": {
+      "byte_equal": true,
+      "sha256": [
+        "3779124dabca974aa6305244a3dece6c1f29bb6d55cfcd6d75157bdf4427c803",
+        "3779124dabca974aa6305244a3dece6c1f29bb6d55cfcd6d75157bdf4427c803"
+      ]
+    },
+    "train_3": {
+      "byte_equal": true,
+      "sha256": [
+        "2027fdb472f6c9ece8ded630e836c8ad6b2b3f1dba5854beb18e25618ef8b733",
+        "2027fdb472f6c9ece8ded630e836c8ad6b2b3f1dba5854beb18e25618ef8b733"
+      ]
+    },
+    "validation": {
+      "byte_equal": true,
+      "sha256": [
+        "26cbf5cc0450d4a5530dcce1277f9fa6ebf192739aed3cfdfc02dd60cd123130",
+        "26cbf5cc0450d4a5530dcce1277f9fa6ebf192739aed3cfdfc02dd60cd123130"
+      ]
+    },
+    "holdout": {
+      "byte_equal": true,
+      "sha256": [
+        "a41d677b56241f56cf8a5725fcdf362deb5cd5c37a06635e1b758f471d3a25b6",
+        "a41d677b56241f56cf8a5725fcdf362deb5cd5c37a06635e1b758f471d3a25b6"
+      ]
+    },
+    "test": {
+      "byte_equal": true,
+      "sha256": [
+        "ed8bd82af7ba495b008f7b9a0f8c042717ac5593ae3fc84d8b3624fbc94de528",
+        "ed8bd82af7ba495b008f7b9a0f8c042717ac5593ae3fc84d8b3624fbc94de528"
+      ]
+    }
+  },
+  "matrices": {
+    "train_1": {
+      "byte_equal": true,
+      "sha256": [
+        "46dd952448b292daf73b8cedaa8da835267f6c038d7ebb9ba15f2fde10840779",
+        "46dd952448b292daf73b8cedaa8da835267f6c038d7ebb9ba15f2fde10840779"
+      ]
+    },
+    "train_2": {
+      "byte_equal": true,
+      "sha256": [
+        "4805278b09b98227282dbf383fc0138f55a1d1c4485e801b1834b5085eca3319",
+        "4805278b09b98227282dbf383fc0138f55a1d1c4485e801b1834b5085eca3319"
+      ]
+    },
+    "train_3": {
+      "byte_equal": true,
+      "sha256": [
+        "a87343a0d6892389d973f8dc12fb7c5699c02301f0e4c101e2714aa5776201ff",
+        "a87343a0d6892389d973f8dc12fb7c5699c02301f0e4c101e2714aa5776201ff"
+      ]
+    },
+    "validation": {
+      "byte_equal": true,
+      "sha256": [
+        "721a4a04bc0518b8b703b41d0dee2630ff5fb2e12bcd03d6204bd897c2b71968",
+        "721a4a04bc0518b8b703b41d0dee2630ff5fb2e12bcd03d6204bd897c2b71968"
+      ]
+    },
+    "holdout": {
+      "byte_equal": true,
+      "sha256": [
+        "8918a05208d7c11e1f38dc8074c89ce4644aaf07d39ab47d79f0da8743abe088",
+        "8918a05208d7c11e1f38dc8074c89ce4644aaf07d39ab47d79f0da8743abe088"
+      ]
+    }
+  },
+  "models": {
+    "classifier": {
+      "cbm_sha256": [
+        "4f9b74cf42d2b2ce78fc1f8ebee68a441c10850df465193c6eecb9d3a7da9bc4",
+        "f4493b8434098b110275563bee5da3b26f8cbf63549576c424a873ff9def4025"
+      ],
+      "numeric_equal": true,
+      "metadata_changes": [
+        "model_guid",
+        "train_finish_time"
+      ]
+    },
+    "ranker": {
+      "cbm_sha256": [
+        "f6f053979308eeb187c83ecffd060af53c1753d0dee0984b62647afe4a1e5376",
+        "82067472ae473472572bbd0e618171627cb43337ed869746e0ea7321f47f39e7"
+      ],
+      "numeric_equal": true,
+      "metadata_changes": [
+        "model_guid",
+        "train_finish_time"
+      ]
+    }
+  },
+  "batches": 90,
+  "scores_sha256": "fd8b1d5554dee7edff5bacc474c79085d7965d1824a748921787bb06ec72bb4c",
+  "csv": {
+    "answer": {
+      "byte_equal": true,
+      "sha256": "4fa128b121eb192dbf0cfa36089dba7568272c91c768f8ed386ddd5b474ab5e5",
+      "changed": 0,
+      "changed_sets": 0,
+      "changed_first": 0,
+      "changed_positions": 0,
+      "replaced": 0,
+      "intersection": 310373,
+      "jaccard": 31038.0,
+      "lengths": {
+        "10": 31037,
+        "3": 1
+      },
+      "requests": 31038,
+      "means": {
+        "changed": 0.0,
+        "changed_sets": 0.0,
+        "changed_first": 0.0,
+        "intersection": 9.99977447000451,
+        "jaccard": 1.0
+      }
+    },
+    "answer_extra": {
+      "byte_equal": true,
+      "sha256": "fcbbcc9b313682265d7a93992e918ed1814c4b7e9ef5741e5298cc5574032fe5",
+      "changed": 0,
+      "changed_sets": 0,
+      "changed_first": 0,
+      "changed_positions": 0,
+      "replaced": 0,
+      "intersection": 5390894,
+      "jaccard": 539098.0,
+      "lengths": {
+        "10": 539085,
+        "3": 10,
+        "0": 1,
+        "7": 2
+      },
+      "requests": 539098,
+      "means": {
+        "changed": 0.0,
+        "changed_sets": 0.0,
+        "changed_first": 0.0,
+        "intersection": 9.999840474273695,
+        "jaccard": 1.0
+      }
+    }
+  }
+}

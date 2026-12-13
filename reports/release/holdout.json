@@ -1,0 +1,67 @@
+{
+  "identity": {
+    "models": {
+      "classifier": "99e5a2e5e7a075b30e831dad5bf096b90ca042419060efa9f952278950839688",
+      "ranker": "2da458032cadb0121b997c08c7e129039c3c819930e0f8ff5b241410aece81d9",
+      "r01a": "e66fbb2b62ae789765ac5fa13c60ce64dfa6ce2dbd855d88986eea11fbd678ed"
+    },
+    "config": "a4d231c8e490bd92fe6d1c5abe0ca2a77df25b23c8653c2e6b4d434e50182881",
+    "cut": -86400000000,
+    "slice_files": {
+      "snapshot.parquet": "b5b720ca5d1dc9d2f2f63eea1bd1d96ee59cb7ea644fed352c3e4f5379a4b823",
+      "contacts.parquet": "4d951f7c4b693be7959a8db3efcffab08cf0e40e662438160694e11805d8df1a",
+      "requests.parquet": "925157d1e1077475438df608590c085b1218c5bd90f977aa3ca19e5561e0b08c",
+      "labels.parquet": "b4a6e0c5e7e6fac3d2d73f4a1e9bfd3db9d3f0aeee626dde6ea56ef5dafbde92"
+    },
+    "candidates": "a41d677b56241f56cf8a5725fcdf362deb5cd5c37a06635e1b758f471d3a25b6",
+    "code": "a1348671d2be3121ca6f517e312e5944333f947745c255d57577ae019a83b228"
+  },
+  "queries": 7456,
+  "targets": 11671,
+  "rows": 745568,
+  "metrics": {
+    "AC": {
+      "NDCG@10": 0.21157873023462748,
+      "Recall@10": 0.29657716232720965,
+      "Recall@100": 0.472035901843681,
+      "HitRate@10": 0.3464324034334764,
+      "HitRate@100": 0.5363465665236051,
+      "OracleNDCG@10": 0.48686958780895007
+    },
+    "AC_rank": {
+      "NDCG@10": 0.21312225260117623,
+      "Recall@10": 0.2981060412853403,
+      "Recall@100": 0.472035901843681,
+      "HitRate@10": 0.34763948497854075,
+      "HitRate@100": 0.5363465665236051,
+      "OracleNDCG@10": 0.48686958780895007
+    },
+    "Softmax": {
+      "NDCG@10": 0.21421808934320202,
+      "Recall@10": 0.2988074182122402,
+      "Recall@100": 0.472035901843681,
+      "HitRate@10": 0.3492489270386266,
+      "HitRate@100": 0.5363465665236051,
+      "OracleNDCG@10": 0.48686958780895007
+    },
+    "R01a": {
+      "NDCG@10": 0.20998512586070897,
+      "Recall@10": 0.2941413295111855,
+      "Recall@100": 0.472035901843681,
+      "HitRate@10": 0.34415236051502146,
+      "HitRate@100": 0.5363465665236051,
+      "OracleNDCG@10": 0.48686958780895007
+    }
+  },
+  "ensemble_vs_r01a": {
+    "seed": 20261212,
+    "repeats": 2000,
+    "buyers": 202915,
+    "positive_buyers": 6268,
+    "delta": 0.004232963482493107,
+    "mean": 0.004228001505276303,
+    "lo": 0.002458426798070659,
+    "hi": 0.00604799049219143,
+    "positive": 1.0
+  }
+}

@@ -1,0 +1,1270 @@
+{
+  "anchor_rule_pool": [
+    {
+      "distinct_viewed_pairs": 919812,
+      "uncontacted": 875449,
+      "matching_extra": 539098,
+      "matching_uncontacted": 513542
+    }
+  ],
+  "behavior": {
+    "n": {
+      "n": 2235923,
+      "minimum": 1,
+      "mean": 46.17531730743858,
+      "p50": 9.0,
+      "p75": 34.0,
+      "p90": 105.0,
+      "p95": 197.0,
+      "p99": 595.0,
+      "maximum": 22899
+    },
+    "viewed": {
+      "n": 2235923,
+      "minimum": 0,
+      "mean": 31.094530536158892,
+      "p50": 7.0,
+      "p75": 24.0,
+      "p90": 71.0,
+      "p95": 131.0,
+      "p99": 384.0,
+      "maximum": 9602
+    },
+    "favs": {
+      "n": 2235923,
+      "minimum": 0,
+      "mean": 3.269177874193342,
+      "p50": 0.0,
+      "p75": 2.0,
+      "p90": 8.0,
+      "p95": 15.0,
+      "p99": 49.0,
+      "maximum": 4350
+    },
+    "msgs": {
+      "n": 2235923,
+      "minimum": 0,
+      "mean": 0.7995700209712052,
+      "p50": 0.0,
+      "p75": 0.0,
+      "p90": 2.0,
+      "p95": 4.0,
+      "p99": 13.0,
+      "maximum": 2552
+    },
+    "mc": {
+      "n": 2235923,
+      "minimum": 1,
+      "mean": 2.7473589206783955,
+      "p50": 2.0,
+      "p75": 4.0,
+      "p90": 6.0,
+      "p95": 8.0,
+      "p99": 12.0,
+      "maximum": 26
+    },
+    "reg": {
+      "n": 2235923,
+      "minimum": 0,
+      "mean": 6.743456281812925,
+      "p50": 3.0,
+      "p75": 7.0,
+      "p90": 18.0,
+      "p95": 29.0,
+      "p99": 55.0,
+      "maximum": 85
+    },
+    "loc": {
+      "n": 2235923,
+      "minimum": 1,
+      "mean": 10.626384718972881,
+      "p50": 3.0,
+      "p75": 9.0,
+      "p90": 25.0,
+      "p95": 45.0,
+      "p99": 121.0,
+      "maximum": 837
+    },
+    "views_per_viewed_pair": {
+      "n": 69524976,
+      "minimum": 1,
+      "mean": 1.354147134117673,
+      "p50": 1.0,
+      "p75": 1.0,
+      "p90": 2.0,
+      "p95": 3.0,
+      "p99": 6.0,
+      "maximum": 1572,
+      "repeated": 11919347
+    }
+  },
+  "big_groups": [
+    {
+      "microcat_id": -1062039312,
+      "region_id": -1717773058,
+      "size": 686971
+    },
+    {
+      "microcat_id": 925680763,
+      "region_id": -1717773058,
+      "size": 562098
+    },
+    {
+      "microcat_id": -216280855,
+      "region_id": -1717773058,
+      "size": 557295
+    },
+    {
+      "microcat_id": -620683081,
+      "region_id": -1717773058,
+      "size": 395038
+    },
+    {
+      "microcat_id": -758499181,
+      "region_id": -1717773058,
+      "size": 321351
+    },
+    {
+      "microcat_id": 1952694960,
+      "region_id": -1717773058,
+      "size": 287760
+    },
+    {
+      "microcat_id": 925680763,
+      "region_id": 1976454789,
+      "size": 223966
+    },
+    {
+      "microcat_id": 1184913637,
+      "region_id": -1717773058,
+      "size": 214349
+    },
+    {
+      "microcat_id": -103619302,
+      "region_id": -1717773058,
+      "size": 181291
+    },
+    {
+      "microcat_id": 1644658512,
+      "region_id": -1717773058,
+      "size": 168594
+    }
+  ],
+  "catalog_groups_stats": [
+    {
+      "n": 2290,
+      "minimum": 1,
+      "mean": 8166.854585152839,
+      "p50": 2464.5,
+      "p75": 6496.25,
+      "p90": 15664.299999999997,
+      "p95": 28067.699999999924,
+      "p99": 99676.93000000024,
+      "maximum": 686971,
+      "under11": 21,
+      "under101": 134
+    }
+  ],
+  "catalog_location_missing": [
+    {
+      "mixed": 0,
+      "entirely_unknown": 1
+    }
+  ],
+  "catalog_overlap": [
+    {
+      "history_only": 2638887,
+      "catalog_only": 10991162,
+      "common": 7710935
+    }
+  ],
+  "catalog_summary": [
+    {
+      "n": 18702097,
+      "items": 18702097,
+      "microcats": 27,
+      "locations": 3943,
+      "regions": 85
+    }
+  ],
+  "conversion_ff": [
+    {
+      "exposed": 7200955,
+      "censored": 265464,
+      "prior_or_tied": 115985,
+      "eligible": 6819506,
+      "converted": 320193
+    }
+  ],
+  "conversion_fv": [
+    {
+      "exposed": 69524976,
+      "censored": 2542575,
+      "prior_or_tied": 204668,
+      "eligible": 66777733,
+      "converted": 1323984
+    }
+  ],
+  "group_rule_pool": [
+    {
+      "eligible_groups": 539098,
+      "eligible_users": 198659,
+      "tied_groups": 12242,
+      "matched_any_tie": 539098,
+      "matched_pick": 532580
+    }
+  ],
+  "heavy": [
+    {
+      "users": 2235923,
+      "events": 103244454,
+      "pairs": 10491996684,
+      "heavy_users": 2236,
+      "heavy_events": 6218980,
+      "heavy_pairs": 3561828681,
+      "threshold": 1804,
+      "max_viewed": 9602
+    }
+  ],
+  "history_duplicates": {
+    "extra_rows": 1746177
+  },
+  "history_location": [
+    {
+      "locations": 3845,
+      "multiregion": 0,
+      "with_unknown": 1
+    }
+  ],
+  "history_total": [
+    {
+      "pairs": 70413135,
+      "events": 103244454,
+      "views": 94147047,
+      "favorites": 7309630,
+      "messages": 1787777
+    }
+  ],
+  "item_types": [
+    {
+      "n": 10349822,
+      "minimum": 1,
+      "mean": 6.8033184532062485,
+      "p50": 2.0,
+      "p75": 6.0,
+      "p90": 14.0,
+      "p95": 24.0,
+      "p99": 65.0,
+      "maximum": 15044,
+      "viewed": 10278384,
+      "favorited": 3268688,
+      "contacted": 1144995
+    }
+  ],
+  "known_groups": [
+    {
+      "n": 2289,
+      "minimum": 1,
+      "mean": 8100.744429882045,
+      "p50": 2464.0,
+      "p75": 6476.0,
+      "p90": 15659.6,
+      "p95": 27761.799999999967,
+      "p99": 99414.79999999999,
+      "maximum": 686971,
+      "under11": 21,
+      "under101": 134
+    }
+  ],
+  "location": [
+    {
+      "locations": 3943,
+      "multiregion": 0,
+      "max_regions": 1
+    }
+  ],
+  "message_intervals": {
+    "prior_v": {
+      "n": 1783594,
+      "minimum": 0,
+      "mean": 1.7861037881939499,
+      "p50": 1.0,
+      "p75": 2.0,
+      "p90": 4.0,
+      "p95": 5.0,
+      "p99": 10.0,
+      "maximum": 466
+    },
+    "from_first": {
+      "n": 1559306,
+      "minimum": 1,
+      "mean": 56659.77375447795,
+      "p50": 92.0,
+      "p75": 2404.0,
+      "p90": 129089.5,
+      "p95": 353780.0,
+      "p99": 1089781.1999999965,
+      "maximum": 2417050,
+      "bins": {
+        "s60": 643813,
+        "s300": 1010095,
+        "s1800": 1154785,
+        "s3600": 1188652,
+        "s21600": 1268805,
+        "s86400": 1372922,
+        "over24h": 186384
+      }
+    },
+    "from_last": {
+      "n": 1559306,
+      "minimum": 1,
+      "mean": 7083.982963574821,
+      "p50": 40.0,
+      "p75": 96.0,
+      "p90": 369.0,
+      "p95": 4214.0,
+      "p99": 179073.84999999986,
+      "maximum": 2338312,
+      "bins": {
+        "s60": 992026,
+        "s300": 1386376,
+        "s1800": 1464746,
+        "s3600": 1478540,
+        "s21600": 1506502,
+        "s86400": 1533195,
+        "over24h": 26111
+      }
+    },
+    "from_fav": {
+      "n": 415346,
+      "minimum": 1,
+      "mean": 85027.2948866728,
+      "p50": 1318.0,
+      "p75": 58357.75,
+      "p90": 252287.0,
+      "p95": 500162.5,
+      "p99": 1146352.55,
+      "maximum": 2401867,
+      "bins": {
+        "s60": 81912,
+        "s300": 156017,
+        "s1800": 216006,
+        "s3600": 233113,
+        "s21600": 275379,
+        "s86400": 333630,
+        "over24h": 81716
+      }
+    }
+  },
+  "messages": [
+    {
+      "pairs": 1783594,
+      "n_messages": 1787777,
+      "repeated_pairs": 956,
+      "viewed": 1559306,
+      "favorited": 415346,
+      "repeat_views": 675294,
+      "no_prior": 212173,
+      "tied": 17628
+    }
+  ],
+  "meta_changes": [
+    {
+      "changed": 41785,
+      "microcat": 3593,
+      "loc": 38293,
+      "region": 29579,
+      "max_variants": 17
+    }
+  ],
+  "meta_conflicts": [
+    {
+      "shared_events": 77235026,
+      "items_m": 6391,
+      "items_l": 48100,
+      "items_r": 37486,
+      "events_m": 49622,
+      "events_l": 633787,
+      "events_r": 491442
+    }
+  ],
+  "profiles": {
+    "catalog": {
+      "schema": {
+        "item_id": "int32",
+        "microcat_id": "int32",
+        "location_id": "int32",
+        "region_id": "int32"
+      },
+      "n": 18702097,
+      "null_item_id": 0,
+      "negative_item_id": 9374078,
+      "zero_item_id": 0,
+      "minus_one_item_id": 0,
+      "null_microcat_id": 0,
+      "negative_microcat_id": 8935028,
+      "zero_microcat_id": 0,
+      "minus_one_microcat_id": 0,
+      "null_location_id": 0,
+      "negative_location_id": 10549999,
+      "zero_location_id": 0,
+      "minus_one_location_id": 0,
+      "null_region_id": 159493,
+      "negative_region_id": 12415427,
+      "zero_region_id": 0,
+      "minus_one_region_id": 0
+    },
+    "history": {
+      "schema": {
+        "user_id": "int32",
+        "item_id": "int32",
+        "event_type": "large_string",
+        "event_time_offset_us": "int64",
+        "microcat_id": "int32",
+        "location_id": "int32",
+        "region_id": "int32"
+      },
+      "n": 103244454,
+      "null_user_id": 0,
+      "negative_user_id": 51280420,
+      "zero_user_id": 0,
+      "minus_one_user_id": 0,
+      "null_item_id": 0,
+      "negative_item_id": 51833909,
+      "zero_item_id": 0,
+      "minus_one_item_id": 0,
+      "null_event_type": 0,
+      "empty_event_type": 0,
+      "null_event_time_offset_us": 0,
+      "null_microcat_id": 0,
+      "negative_microcat_id": 51941439,
+      "zero_microcat_id": 0,
+      "minus_one_microcat_id": 0,
+      "null_location_id": 0,
+      "negative_location_id": 58172357,
+      "zero_location_id": 0,
+      "minus_one_location_id": 0,
+      "null_region_id": 698955,
+      "negative_region_id": 68837967,
+      "zero_region_id": 0,
+      "minus_one_region_id": 0
+    },
+    "requests": {
+      "schema": {
+        "request_id": "large_string",
+        "user_id": "int32",
+        "anchor_item_id": "int32",
+        "anchor_view_offset_us": "int64"
+      },
+      "n": 31038,
+      "null_request_id": 0,
+      "empty_request_id": 0,
+      "null_user_id": 0,
+      "negative_user_id": 15884,
+      "zero_user_id": 0,
+      "minus_one_user_id": 0,
+      "null_anchor_item_id": 0,
+      "negative_anchor_item_id": 15551,
+      "zero_anchor_item_id": 0,
+      "minus_one_anchor_item_id": 0,
+      "null_anchor_view_offset_us": 0
+    },
+    "requests_extra": {
+      "schema": {
+        "request_id": "large_string",
+        "user_id": "int32",
+        "anchor_item_id": "int32",
+        "anchor_view_offset_us": "int64"
+      },
+      "n": 539098,
+      "null_request_id": 0,
+      "empty_request_id": 0,
+      "null_user_id": 0,
+      "negative_user_id": 268294,
+      "zero_user_id": 0,
+      "minus_one_user_id": 0,
+      "null_anchor_item_id": 0,
+      "negative_anchor_item_id": 270458,
+      "zero_anchor_item_id": 0,
+      "minus_one_anchor_item_id": 0,
+      "null_anchor_view_offset_us": 0
+    }
+  },
+  "recency_proxy": [
+    {
+      "days": 1,
+      "observed": 1379640,
+      "in_catalog": 1370037
+    },
+    {
+      "days": 7,
+      "observed": 4671724,
+      "in_catalog": 4284614
+    },
+    {
+      "days": 28,
+      "observed": 10349822,
+      "in_catalog": 7710935
+    }
+  ],
+  "requests_age": [
+    {
+      "lo": -21600000000,
+      "hi": -1000000,
+      "n": 31038,
+      "minimum": 0.0002777777777777778,
+      "mean": 2.7845179564834557,
+      "p50": 2.6927777777777777,
+      "p75": 4.251388888888889,
+      "p90": 5.284527777777778,
+      "p95": 5.621041666666664,
+      "p99": 5.927191666666667,
+      "maximum": 6.0
+    }
+  ],
+  "requests_catalog_rule": [
+    {
+      "n": 31038,
+      "latest": 31038,
+      "tied_queries": 695,
+      "deterministic": 30654
+    }
+  ],
+  "requests_extra_age": [
+    {
+      "lo": -21600000000,
+      "hi": -1000000,
+      "n": 539098,
+      "minimum": 0.0002777777777777778,
+      "mean": 2.7878171758917385,
+      "p50": 2.696111111111111,
+      "p75": 4.281597222222222,
+      "p90": 5.301666666666667,
+      "p95": 5.6475,
+      "p99": 5.927222222222222,
+      "maximum": 6.0
+    }
+  ],
+  "requests_extra_catalog_rule": [
+    {
+      "n": 539098,
+      "latest": 539098,
+      "tied_queries": 12242,
+      "deterministic": 532580
+    }
+  ],
+  "requests_extra_hours": [
+    {
+      "hour": -6,
+      "n": 77473
+    },
+    {
+      "hour": -5,
+      "n": 79934
+    },
+    {
+      "hour": -4,
+      "n": 84551
+    },
+    {
+      "hour": -3,
+      "n": 90120
+    },
+    {
+      "hour": -2,
+      "n": 96764
+    },
+    {
+      "hour": -1,
+      "n": 110256
+    }
+  ],
+  "requests_extra_keys": [
+    {
+      "n": 539098,
+      "ids": 539098,
+      "users": 198659,
+      "anchors": 350574,
+      "pairs": 539098,
+      "unique_rows": 539098
+    }
+  ],
+  "requests_extra_multiplicity": {
+    "per_user": {
+      "n": 198659,
+      "minimum": 1,
+      "mean": 2.713685259666061,
+      "p50": 1.0,
+      "p75": 3.0,
+      "p90": 6.0,
+      "p95": 9.0,
+      "p99": 20.0,
+      "maximum": 78,
+      "singleton_queries": 106649
+    },
+    "per_anchor": {
+      "n": 350574,
+      "minimum": 1,
+      "mean": 1.5377580767541232,
+      "p50": 1.0,
+      "p75": 1.0,
+      "p90": 2.0,
+      "p95": 4.0,
+      "p99": 9.0,
+      "maximum": 386,
+      "singleton_queries": 280788
+    },
+    "per_user_group": {
+      "n": 539098,
+      "minimum": 1,
+      "mean": 1.0,
+      "p50": 1.0,
+      "p75": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "maximum": 1,
+      "singleton_queries": 539098
+    },
+    "remaining": {
+      "n": 539098,
+      "minimum": 0,
+      "mean": 55830.203289568875,
+      "p50": 15771.0,
+      "p75": 59808.0,
+      "p90": 134767.0,
+      "p95": 287759.0,
+      "p99": 562097.0,
+      "maximum": 686970
+    }
+  },
+  "requests_extra_rules": [
+    {
+      "n": 539098,
+      "in_catalog": 539098,
+      "missing_region": 0,
+      "in_history": 539098,
+      "exact_view": 539098,
+      "duplicate_view": 7501,
+      "only_pair_event": 384119,
+      "only_item_event": 25741,
+      "contacted": 25556,
+      "contacted_before_view": 22875,
+      "last_view": 208647,
+      "last_listed": 209033,
+      "last_microcat": 276593,
+      "last_group": 535549,
+      "last_active_group": 535874,
+      "last_pair": 539098,
+      "later_event": 341065,
+      "h1": 110256,
+      "h6": 539098,
+      "under11": 13,
+      "under101": 838,
+      "cannot10": 13,
+      "cannot100": 838
+    }
+  ],
+  "requests_hours": [
+    {
+      "hour": -6,
+      "n": 4329
+    },
+    {
+      "hour": -5,
+      "n": 4625
+    },
+    {
+      "hour": -4,
+      "n": 4907
+    },
+    {
+      "hour": -3,
+      "n": 5284
+    },
+    {
+      "hour": -2,
+      "n": 5668
+    },
+    {
+      "hour": -1,
+      "n": 6225
+    }
+  ],
+  "requests_keys": [
+    {
+      "n": 31038,
+      "ids": 31038,
+      "users": 11397,
+      "anchors": 28661,
+      "pairs": 31038,
+      "unique_rows": 31038
+    }
+  ],
+  "requests_multiplicity": {
+    "per_user": {
+      "n": 11397,
+      "minimum": 1,
+      "mean": 2.7233482495393524,
+      "p50": 1.0,
+      "p75": 3.0,
+      "p90": 6.0,
+      "p95": 9.0,
+      "p99": 21.0,
+      "maximum": 58,
+      "singleton_queries": 6167
+    },
+    "per_anchor": {
+      "n": 28661,
+      "minimum": 1,
+      "mean": 1.0829349987788284,
+      "p50": 1.0,
+      "p75": 1.0,
+      "p90": 1.0,
+      "p95": 2.0,
+      "p99": 3.0,
+      "maximum": 31,
+      "singleton_queries": 27076
+    },
+    "per_user_group": {
+      "n": 31038,
+      "minimum": 1,
+      "mean": 1.0,
+      "p50": 1.0,
+      "p75": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0,
+      "maximum": 1,
+      "singleton_queries": 31038
+    },
+    "remaining": {
+      "n": 31038,
+      "minimum": 3,
+      "mean": 55920.24618209936,
+      "p50": 15661.0,
+      "p75": 59808.0,
+      "p90": 134767.0,
+      "p95": 287759.0,
+      "p99": 562097.0,
+      "maximum": 686970
+    }
+  },
+  "requests_rules": [
+    {
+      "n": 31038,
+      "in_catalog": 31038,
+      "missing_region": 0,
+      "in_history": 31038,
+      "exact_view": 31038,
+      "duplicate_view": 427,
+      "only_pair_event": 22094,
+      "only_item_event": 1454,
+      "contacted": 1410,
+      "contacted_before_view": 1259,
+      "last_view": 11967,
+      "last_listed": 11986,
+      "last_microcat": 15782,
+      "last_group": 30835,
+      "last_active_group": 30852,
+      "last_pair": 31038,
+      "later_event": 19714,
+      "h1": 6225,
+      "h6": 31038,
+      "under11": 1,
+      "under101": 47,
+      "cannot10": 1,
+      "cannot100": 47
+    }
+  ],
+  "seconds": [
+    {
+      "occupied_ticks": 2419174,
+      "max_gap_s": 2.0,
+      "gaps_over_min": 0
+    }
+  ],
+  "slices": [
+    {
+      "positives": 11703,
+      "viewed": 3134,
+      "repeated": 1617,
+      "favorited": 1313,
+      "new_to_user": 8531,
+      "h1": 316,
+      "h6": 1254,
+      "h24": 1848,
+      "h72": 2438,
+      "same_location": 9109,
+      "top100_ties": 1578,
+      "top_decile_ties": 6381,
+      "avg_views7": 87.0645133726395,
+      "median_views7": 10.0,
+      "median_relative_rank": 0.0847457627118644,
+      "snapshot_size": 9652792,
+      "unknown_region": 41107,
+      "snapshot_median_views7": 0.0,
+      "anchors": 548792,
+      "anchor_users": 199323,
+      "empty": 541523,
+      "max_targets": 45,
+      "avg_targets": 0.021325019315150368,
+      "target_counts": [
+        {
+          "n": 0,
+          "queries": 541523
+        },
+        {
+          "n": 1,
+          "queries": 5340
+        },
+        {
+          "n": 2,
+          "queries": 1002
+        },
+        {
+          "n": 3,
+          "queries": 416
+        },
+        {
+          "n": 4,
+          "queries": 201
+        },
+        {
+          "n": 5,
+          "queries": 99
+        },
+        {
+          "n": 6,
+          "queries": 87
+        },
+        {
+          "n": 7,
+          "queries": 35
+        },
+        {
+          "n": 8,
+          "queries": 23
+        },
+        {
+          "n": 9,
+          "queries": 10
+        },
+        {
+          "n": 10,
+          "queries": 15
+        },
+        {
+          "n": 11,
+          "queries": 12
+        },
+        {
+          "n": 12,
+          "queries": 7
+        },
+        {
+          "n": 13,
+          "queries": 7
+        },
+        {
+          "n": 14,
+          "queries": 2
+        },
+        {
+          "n": 15,
+          "queries": 2
+        },
+        {
+          "n": 17,
+          "queries": 1
+        },
+        {
+          "n": 18,
+          "queries": 1
+        },
+        {
+          "n": 19,
+          "queries": 2
+        },
+        {
+          "n": 20,
+          "queries": 3
+        },
+        {
+          "n": 22,
+          "queries": 1
+        },
+        {
+          "n": 24,
+          "queries": 1
+        },
+        {
+          "n": 32,
+          "queries": 1
+        },
+        {
+          "n": 45,
+          "queries": 1
+        }
+      ],
+      "audit_matched": 17923,
+      "audit_global_new": 6224,
+      "future_first_pairs": 69370,
+      "cut_seconds": -259200
+    },
+    {
+      "positives": 11445,
+      "viewed": 3124,
+      "repeated": 1657,
+      "favorited": 1320,
+      "new_to_user": 8275,
+      "h1": 318,
+      "h6": 1265,
+      "h24": 1868,
+      "h72": 2425,
+      "same_location": 8677,
+      "top100_ties": 1509,
+      "top_decile_ties": 6353,
+      "avg_views7": 77.28318042813456,
+      "median_views7": 10.0,
+      "median_relative_rank": 0.08118811881188119,
+      "snapshot_size": 9893217,
+      "unknown_region": 42268,
+      "snapshot_median_views7": 0.0,
+      "anchors": 591198,
+      "anchor_users": 213726,
+      "empty": 583867,
+      "max_targets": 40,
+      "avg_targets": 0.019358996478337206,
+      "target_counts": [
+        {
+          "n": 0,
+          "queries": 583867
+        },
+        {
+          "n": 1,
+          "queries": 5495
+        },
+        {
+          "n": 2,
+          "queries": 997
+        },
+        {
+          "n": 3,
+          "queries": 383
+        },
+        {
+          "n": 4,
+          "queries": 196
+        },
+        {
+          "n": 5,
+          "queries": 92
+        },
+        {
+          "n": 6,
+          "queries": 48
+        },
+        {
+          "n": 7,
+          "queries": 31
+        },
+        {
+          "n": 8,
+          "queries": 31
+        },
+        {
+          "n": 9,
+          "queries": 16
+        },
+        {
+          "n": 10,
+          "queries": 3
+        },
+        {
+          "n": 11,
+          "queries": 6
+        },
+        {
+          "n": 12,
+          "queries": 7
+        },
+        {
+          "n": 13,
+          "queries": 3
+        },
+        {
+          "n": 14,
+          "queries": 5
+        },
+        {
+          "n": 15,
+          "queries": 4
+        },
+        {
+          "n": 16,
+          "queries": 1
+        },
+        {
+          "n": 17,
+          "queries": 3
+        },
+        {
+          "n": 19,
+          "queries": 1
+        },
+        {
+          "n": 20,
+          "queries": 1
+        },
+        {
+          "n": 21,
+          "queries": 1
+        },
+        {
+          "n": 22,
+          "queries": 2
+        },
+        {
+          "n": 24,
+          "queries": 2
+        },
+        {
+          "n": 27,
+          "queries": 1
+        },
+        {
+          "n": 31,
+          "queries": 1
+        },
+        {
+          "n": 40,
+          "queries": 1
+        }
+      ],
+      "audit_matched": 17970,
+      "audit_global_new": 6525,
+      "future_first_pairs": 68670,
+      "cut_seconds": -172800
+    },
+    {
+      "positives": 11671,
+      "viewed": 3236,
+      "repeated": 1661,
+      "favorited": 1409,
+      "new_to_user": 8386,
+      "h1": 342,
+      "h6": 1234,
+      "h24": 1906,
+      "h72": 2513,
+      "same_location": 9054,
+      "top100_ties": 1460,
+      "top_decile_ties": 6498,
+      "avg_views7": 76.25387713135122,
+      "median_views7": 10.0,
+      "median_relative_rank": 0.08023958279547684,
+      "snapshot_size": 10124662,
+      "unknown_region": 43161,
+      "snapshot_median_views7": 0.0,
+      "anchors": 535408,
+      "anchor_users": 202915,
+      "empty": 527952,
+      "max_targets": 39,
+      "avg_targets": 0.0217983294982518,
+      "target_counts": [
+        {
+          "n": 0,
+          "queries": 527952
+        },
+        {
+          "n": 1,
+          "queries": 5561
+        },
+        {
+          "n": 2,
+          "queries": 1034
+        },
+        {
+          "n": 3,
+          "queries": 387
+        },
+        {
+          "n": 4,
+          "queries": 199
+        },
+        {
+          "n": 5,
+          "queries": 107
+        },
+        {
+          "n": 6,
+          "queries": 58
+        },
+        {
+          "n": 7,
+          "queries": 35
+        },
+        {
+          "n": 8,
+          "queries": 19
+        },
+        {
+          "n": 9,
+          "queries": 11
+        },
+        {
+          "n": 10,
+          "queries": 10
+        },
+        {
+          "n": 11,
+          "queries": 4
+        },
+        {
+          "n": 12,
+          "queries": 5
+        },
+        {
+          "n": 13,
+          "queries": 8
+        },
+        {
+          "n": 14,
+          "queries": 3
+        },
+        {
+          "n": 16,
+          "queries": 3
+        },
+        {
+          "n": 17,
+          "queries": 1
+        },
+        {
+          "n": 18,
+          "queries": 2
+        },
+        {
+          "n": 22,
+          "queries": 2
+        },
+        {
+          "n": 23,
+          "queries": 1
+        },
+        {
+          "n": 24,
+          "queries": 1
+        },
+        {
+          "n": 26,
+          "queries": 1
+        },
+        {
+          "n": 29,
+          "queries": 1
+        },
+        {
+          "n": 34,
+          "queries": 1
+        },
+        {
+          "n": 36,
+          "queries": 1
+        },
+        {
+          "n": 39,
+          "queries": 1
+        }
+      ],
+      "audit_matched": 17800,
+      "audit_global_new": 6141,
+      "future_first_pairs": 67854,
+      "cut_seconds": -86400
+    }
+  ],
+  "strict_repeat": [
+    {
+      "pairs_with_view": 1559306,
+      "repeated_seconds": 652835
+    }
+  ],
+  "subset": [
+    {
+      "missing": 0
+    }
+  ],
+  "time_extent": [
+    {
+      "lo": -2419200000000,
+      "hi": -1000000,
+      "nonnegative": 0,
+      "subsecond": 0
+    }
+  ],
+  "time_summary": {
+    "days": 28,
+    "hours": 672,
+    "min_hour": {
+      "hour": -590,
+      "n": 33112
+    },
+    "max_hour": {
+      "hour": -45,
+      "n": 267503
+    },
+    "min_day": {
+      "day": -25,
+      "favorite": 228722,
+      "first_text_message": 54438,
+      "view": 2941523,
+      "total": 3224683
+    },
+    "max_day": {
+      "day": -3,
+      "favorite": 279414,
+      "first_text_message": 69684,
+      "view": 3639684,
+      "total": 3988782
+    }
+  },
+  "unknown_geo": [
+    {
+      "location_id": -321407679,
+      "n": 159493
+    }
+  ],
+  "user_conversion_ff": [
+    {
+      "users": 854998,
+      "converted": 161965
+    }
+  ],
+  "user_conversion_fv": [
+    {
+      "users": 2194419,
+      "converted": 375353
+    }
+  ],
+  "user_overlap": [
+    {
+      "small_users": 11397,
+      "extra_users_with_additional_queries": 0,
+      "extra_queries_for_small_users_excluding_small": 0
+    }
+  ],
+  "user_types": [
+    {
+      "users": 2235923,
+      "viewers": 2228957,
+      "favoriters": 878169,
+      "senders": 433908
+    }
+  ],
+  "view_only_once": [
+    {
+      "repeated_raw": 11919347,
+      "repeated_distinct_seconds": 11141492
+    }
+  ]
+}

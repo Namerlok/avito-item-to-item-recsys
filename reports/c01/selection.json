@@ -1,0 +1,93 @@
+{
+  "generator": {
+    "spec": {
+      "kind": "rrf",
+      "k": 60,
+      "weights": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "guarantee": true
+    },
+    "variant": "rrf_60_4_1_1_1_keep10",
+    "NDCG@10": 0.18301795767825582,
+    "Recall@10": 0.25138123727521877,
+    "Recall@100": 0.41283468940451384,
+    "HitRate@10": 0.29641249488473603,
+    "HitRate@100": 0.47428727322329833,
+    "OracleNDCG@10": 0.4270864211417561,
+    "pairs": 4217,
+    "new_vs_b02": 718,
+    "lost_vs_b02": 169,
+    "from_7564": 675,
+    "positive": 7331,
+    "mean_length": 99.99809030145956,
+    "recall_new": 0.16889530855503057,
+    "queries_new": 5432,
+    "recall_known": 0.9671335200746964,
+    "queries_known": 2601
+  },
+  "oracle": {
+    "spec": {
+      "kind": "rrf",
+      "k": 60,
+      "weights": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "guarantee": true
+    },
+    "variant": "rrf_60_4_1_1_1_keep10",
+    "NDCG@10": 0.18301795767825582,
+    "Recall@10": 0.25138123727521877,
+    "Recall@100": 0.41283468940451384,
+    "HitRate@10": 0.29641249488473603,
+    "HitRate@100": 0.47428727322329833,
+    "OracleNDCG@10": 0.4270864211417561,
+    "pairs": 4217,
+    "new_vs_b02": 718,
+    "lost_vs_b02": 169,
+    "from_7564": 675,
+    "positive": 7331,
+    "mean_length": 99.99809030145956,
+    "recall_new": 0.16889530855503057,
+    "queries_new": 5432,
+    "recall_known": 0.9671335200746964,
+    "queries_known": 2601
+  },
+  "ranking": {
+    "spec": {
+      "kind": "rrf",
+      "k": 60,
+      "weights": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "guarantee": true,
+      "reorder": true
+    },
+    "variant": "rrf_60_4_1_1_1_keep10_order72",
+    "NDCG@10": 0.18604410333343502,
+    "Recall@10": 0.2529514983922676,
+    "Recall@100": 0.41283468940451384,
+    "HitRate@10": 0.2980493793479744,
+    "HitRate@100": 0.47428727322329833,
+    "OracleNDCG@10": 0.4270864211417561,
+    "pairs": 4217,
+    "new_vs_b02": 718,
+    "lost_vs_b02": 169,
+    "from_7564": 675,
+    "positive": 7331,
+    "mean_length": 99.99809030145956,
+    "recall_new": 0.16889530855503057,
+    "queries_new": 5432,
+    "recall_known": 0.9671335200746964,
+    "queries_known": 2601
+  }
+}

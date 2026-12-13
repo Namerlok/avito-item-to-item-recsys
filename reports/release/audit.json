@@ -1,0 +1,36 @@
+{
+  "answer_extra": {
+    "requests": 539098,
+    "positions": 5390894,
+    "short": 13,
+    "shortest": 0,
+    "longest": 10,
+    "invalid": 0,
+    "negative_positions": 2920794,
+    "cold_positions": 2672,
+    "bytes": 72411407,
+    "sha256": "fcbbcc9b313682265d7a93992e918ed1814c4b7e9ef5741e5298cc5574032fe5",
+    "short_expected": 13
+  },
+  "answer": {
+    "requests": 31038,
+    "positions": 310373,
+    "short": 1,
+    "shortest": 3,
+    "longest": 10,
+    "invalid": 0,
+    "negative_positions": 168495,
+    "cold_positions": 171,
+    "bytes": 4169219,
+    "sha256": "4fa128b121eb192dbf0cfa36089dba7568272c91c768f8ed386ddd5b474ab5e5",
+    "short_expected": 1
+  },
+  "candidates": {
+    "requests": 539098,
+    "positions": 53884414,
+    "invalid": 0,
+    "cold_positions": 27280,
+    "distinct_cold_items": 4793,
+    "outside_reserve": 0
+  }
+}

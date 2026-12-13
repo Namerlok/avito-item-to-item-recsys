@@ -1,0 +1,30 @@
+{
+  "graph": {
+    "order": "count",
+    "support": 1
+  },
+  "winner": {
+    "mode": "B",
+    "order": "count",
+    "support": 1,
+    "quota": 50
+  },
+  "reference": {
+    "NDCG@10": 0.18604410333343502,
+    "Recall@10": 0.2529514983922676,
+    "Recall@100": 0.47056624414914305,
+    "HitRate@10": 0.2980493793479744,
+    "HitRate@100": 0.5374437320965761,
+    "OracleNDCG@10": 0.48626318737693197,
+    "pairs": 4897,
+    "new_vs_b02": 1429,
+    "lost_vs_b02": 200,
+    "from_7564": 1383,
+    "positive": 7331,
+    "mean_length": 99.99809030145956,
+    "recall_new": 0.2579831257875282,
+    "queries_new": 5432,
+    "recall_known": 0.9509378261108364,
+    "queries_known": 2601
+  }
+}

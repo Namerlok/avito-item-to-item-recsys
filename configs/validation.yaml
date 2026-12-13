@@ -1,0 +1,23 @@
+day_us: 86400000000
+hour_us: 3600000000
+anchor_hours: 6
+target_days: 1
+cutoff_days:
+  train_1: -5
+  train_2: -4
+  train_3: -3
+  validation: -2
+  holdout: -1
+evaluation_slice: validation
+reserved_slice: holdout
+candidate_k: 100
+ranking_k: 10
+batches: 16
+memory_limit: 8GB
+threads: 6
+group_size_edges: [101, 1001, 10001, 100001]
+activity_edges: [10, 50, 200, 1000]
+history_path: data/raw/history.parquet
+slice_root: data/processed/temporal
+prediction_path: artifacts/b01/validation.parquet
+report_dir: reports/b01

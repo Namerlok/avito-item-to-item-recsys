@@ -1,0 +1,162 @@
+day_us: 86400000000
+hour_us: 3600000000
+anchor_hours: 6
+target_days: 1
+cutoff_days:
+  train_1: -5
+  train_2: -4
+  train_3: -3
+  validation: -2
+  holdout: -1
+candidate_k: 100
+ranking_k: 10
+batches: 16
+memory_limit: 8GB
+threads: 6
+history_path: data/raw/history.parquet
+slice_root: artifacts/release/slices
+test_cut_us: 0
+history_days: 28
+history_end: exclusive
+raw_sha256:
+  README.md: 3620752665ed0e90405f429ed625374e080ef289bb3ad66e49d1a3712e12507a
+  catalog.parquet: e9f144e538038f80723afaa6fd7d5eba73859546c32f1db4a06a94bbec23a2ec
+  history.parquet: 064eb96a435bfb2b075ac5744e37f2988257cbfbed828635a073f6695a97f249
+  requests.parquet: 9ac8b89384fbeaa4dacfe8cb6a67a186ebaa0ab2f36410c2b91eb9022d084b36
+  requests_extra.parquet: cef8e04ed6cf1c0963756e68762f4c74aefa9ff547d05dd9069f64b59ed230ae
+generator:
+  sources:
+  - score: buyers_24
+    location: regional
+    mode: h100
+  - score: message_decay_24
+    location: regional
+    mode: h100
+  - score: views_24
+    location: preferred
+    mode: regional_h50
+  c01:
+    kind: rrf
+    k: 60
+    weights:
+    - 4
+    - 1
+    - 1
+    - 1
+    guarantee: true
+  history_hours:
+  - 168
+  - 72
+  favorite_weight: 3
+  protected: 10
+  fallback: views_desc_signed_item_asc
+  c02:
+    depth: 128
+    shift: 5
+    days: 7
+    max_seconds: 1800
+    winner:
+      mode: B
+      order: count
+      support: 1
+      quota: 50
+  other_seeds: 3
+  vote_k: 60
+  other_weight: 0.5
+  merge: protected_graph_c01_then_history72
+  graph_ties: support_desc_signed_item_asc
+features:
+- ready_rank
+- hybrid_rank
+- protected
+- h_rank
+- v_rank
+- m_rank
+- l_rank
+- h_score
+- v_score
+- m_score
+- l_score
+- rrf_score
+- history72
+- history168
+- view_seconds
+- favorite_rows
+- view_age_hours
+- favorite_age_hours
+- in_history
+- views_24
+- views_72
+- buyers_24
+- buyers_72
+- favorites_24
+- favorites_168
+- messages_24
+- messages_168
+- message_decay_24
+- same_anchor_location
+- same_preferred_location
+- group_size
+- history_size
+- anchor_age_hours
+- c02_rank
+- n_ab
+- cosine
+- supporting_seeds
+- anchor_link
+- graph_vote
+- views_1h
+- views_6h
+- views_7d
+- viewers_6h
+- viewers_7d
+- trend_6h
+- trend_24h
+- share_6_24
+- share_24_168
+- viewer_ratio
+- first_age
+- last_age
+- last_view_age
+- last_fav_age
+- last_msg_age
+- observed_days
+- span_hours
+- views_per_day
+classifier:
+  iterations: 200
+  depth: 6
+  learning_rate: 0.05
+  random_seed: 20261211
+  thread_count: 12
+  task_type: CPU
+  verbose: false
+  allow_writing_files: false
+  loss_function: Logloss
+ranker:
+  iterations: 200
+  depth: 6
+  learning_rate: 0.05
+  random_seed: 20261211
+  thread_count: 12
+  task_type: CPU
+  verbose: false
+  allow_writing_files: false
+  loss_function: PairLogit
+cohort:
+  seed: 20261211
+  classifier: hits_and_equal_misses_by_hash_then_request
+  ranker: mixed_only
+  order:
+  - slice_id
+  - request_id
+  - hybrid_rank
+ensemble:
+  temperature: 0.5
+  alpha: 0.5
+  epsilon: 1.0e-12
+  tie: hybrid_rank
+  single_tie:
+  - ready_rank_nulls_last
+  - signed_item_id
+batch_size: 6000
